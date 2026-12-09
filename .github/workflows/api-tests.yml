@@ -12,6 +12,7 @@ jobs:
     timeout-minutes: 30
     env:
       PYTHONPATH: tests   # щоб тести з tests/new бачили helpers.py
+      KVYT_PASSWORD: ${{ secrets.KVYT_PASSWORD }}  # передаємо пароль користувача для тестів
     steps:
       - uses: actions/checkout@v7
 
